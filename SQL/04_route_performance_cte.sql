@@ -21,6 +21,5 @@ SELECT
 	actual_passengers,
 	target_status
 FROM route_performance
-
 WHERE target_status='Target Met'
 ORDER BY actual_passengers desc;
