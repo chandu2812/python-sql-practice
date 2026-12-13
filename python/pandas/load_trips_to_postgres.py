@@ -20,7 +20,7 @@ url = URL.create(
     password="keep ur password here",
     host="localhost",
     port=5432,
-    database="practice"
+    database="ur db "
 )
 engine =create_engine(url)
 
