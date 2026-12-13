@@ -14,8 +14,6 @@ df_clean = df.dropna(subset=["passengers"]).copy()
 df_clean = df_clean[df_clean["passengers"] > 0]
 df_clean["passengers"] = df_clean["passengers"].astype(int)
 
-# DB_URL = "postgresql+psycopg2://postgres:chandu2006#@localhost:5432/practice"
-# engine = create_engine(DB_URL)
 url = URL.create(
     drivername="postgresql+psycopg2",
     username="postgres",
